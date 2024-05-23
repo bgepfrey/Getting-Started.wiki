@@ -16,3 +16,18 @@ Apparently, I had to sign up to get access to the @azure feature. I hope I get a
 
 
 Let's get started on learning today. Starting with learning about prompts. 
+
+
+Need to remember the 4 S's:
+Single: Always focus your prompt on a single, well-defined task or question. This clarity is crucial for eliciting accurate and useful responses from Copilot.
+Specific: Ensure that your instructions are explicit and detailed. Specificity leads to more applicable and precise code suggestions.
+Short: While being specific, keep prompts concise and to the point. This balance ensures clarity without overloading Copilot or complicating the interaction.
+Surround: Utilize descriptive filenames and keep related files open. This provides Copilot with rich context, leading to more tailored code suggestions.
+
+Also Assert and iterate, keep working on it and it gets better. 
+Other than that, lots of good tips on how to prompt. Looking forward to using them. On to the next one:
+Using GitHub Copilot with JavaScript. Hmmmm..... If I can remember like 10% of Java will that be good??? Bing says no, but here we go....
+
+
+
+
