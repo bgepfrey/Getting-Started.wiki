@@ -9,4 +9,10 @@ I’m going to skip down now to Introduction to GitHub, might need that first.
 Should have done Introduction to GitHub first 😉
 Ok, Day 1 is done, lots of just setup and introductions. 
 
+# Day 2
+I learned about wiki's yesterday, can you tell?
 
+Apparently, I had to sign up to get access to the @azure feature. I hope I get access in the next 29 days...
+
+
+Let's get started on learning today. Starting with learning about prompts. 
