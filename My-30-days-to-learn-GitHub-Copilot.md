@@ -31,3 +31,17 @@ Using GitHub Copilot with JavaScript. Hmmmm..... If I can remember like 10% of J
 
 
 
+This is good to know: 
+
+Environment set up
+First you need to launch the Codespaces environment, which comes preconfigured with the GitHub Copilot extension.
+
+Open the [Codespace with the preconfigured environment](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-javascript?quickstart=1) in your browser.
+On the Create codespace page, review the codespace configuration settings and then select Create new codespace
+Wait for the codespace to start. This startup process can take a few minutes.
+The remaining exercises in this project take place in the context of this development container.
+ Important
+
+**All GitHub accounts can use Codespaces for up to 60 hours free each month with 2 core instances. For more information, see [GitHub Codespaces monthly included storage and core hours](https://docs.github.com/billing/managing-billing-for-github-codespaces/about-billing-for-github-codespaces#monthly-included-storage-and-core-hours-for-personal-accounts).**
+
+
