@@ -44,4 +44,9 @@ The remaining exercises in this project take place in the context of this develo
 
 **All GitHub accounts can use Codespaces for up to 60 hours free each month with 2 core instances. For more information, see [GitHub Codespaces monthly included storage and core hours](https://docs.github.com/billing/managing-billing-for-github-codespaces/about-billing-for-github-codespaces#monthly-included-storage-and-core-hours-for-personal-accounts).**
 
+## Week 2
+We had the long memorial day weekend, and it threw out my drive. I did go over some reading only modules on github and security. So this week was a wash to be honest. 
 
+## Week 3
+# Day 12
+ 
